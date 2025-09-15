@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    border: none;
+    padding: 19px;
+    width: 300px;
+    border-radius: 19px;
+    text-align: center;
+    box-shadow: 2px 2px 7px grey;
+    background-color: rgb(245, 159, 159);
+    margin-bottom: 15px;
+}
+
+.field{
+    width: 100%;
+    background-color: rgb(255, 188, 188);
+    margin-bottom: 20px;
+    border: none;
+    font-size: 15px;
+    padding: 9px;
+    border-radius: 4px;
+    box-shadow: 2px 2px 7px rgb(176, 124, 124);
+    outline: none;
+    cursor: pointer;
+}
+
+/* Chrome, Safari, Edge (WebKit) */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.result{
+    text-align: left;
+    display: block;
+    color: rgb(129, 129, 129);
+    font-size: 20px;
+    margin-bottom: 18px;
+
+}
+
+h3{
+    color: white;
+    font-size: 25px;
+    text-shadow: 2px 2px 5px rgb(122, 77, 77);
+}
+
+.submit{
+    font-size: 14px;
+    padding: 6px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(246, 52, 52);
+    color: white;
+    cursor: default;
+}
+
+.submit:hover{
+    background-color:  rgb(247, 95, 95);
+}
+
+.submit:active{
+    background-color:  rgb(235, 127, 127);
+}

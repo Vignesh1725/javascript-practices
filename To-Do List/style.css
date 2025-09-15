@@ -1,0 +1,72 @@
+/* Reset default browser styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+}
+
+/* Centering using Flexbox */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Styling the To-Do box */
+.todo-container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: center;
+}
+
+#task-input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#add-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#add-btn:hover {
+  background-color: #45a049;
+}
+
+#task-list {
+  margin-top: 20px;
+  list-style-type: none;
+  text-align: left;
+}
+
+#task-list li {
+  padding: 8px;
+  background-color:   rgb(238, 234, 234);
+  border-radius: 5px;
+  box-shadow: 0 4px 19px rgba(0,0,0,0.1);
+}
+
+#alert_msg{
+  color: red;
+  font-size: 12px;
+  text-align: left;
+  margin: 2px;
+  display: block;
+}
